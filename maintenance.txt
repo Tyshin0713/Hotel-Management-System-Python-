@@ -1,0 +1,175 @@
+Room ID=201
+Issue=-
+Status=No Issues
+Date Reported=20251209
+=============================
+Room ID=202
+Issue=-
+Status=No Issues
+Date Reported=20251207
+=============================
+Room ID=203
+Issue=-
+Status=No Issues
+Date Reported=20251207
+=============================
+Room ID=204
+Issue=Weak water pressure in toilet
+Status=Under Repair
+Date Reported=20251212
+=============================
+Room ID=205
+Issue=-
+Status=No Issues
+Date Reported=20251208
+=============================
+Room ID=301
+Issue=Air-conditioner not cold
+Status=Completed
+Date Reported=20251218
+=============================
+Room ID=302
+Issue=-
+Status=No Issues
+Date Reported=20251211
+=============================
+Room ID=303
+Issue=Broken flush button
+Status=Reported
+Date Reported=20251216
+=============================
+Room ID=304
+Issue=-
+Status=No Issues
+Date Reported=20251208
+=============================
+Room ID=305
+Issue=-
+Status=No Issues
+Date Reported=20251215
+=============================
+Room ID=401
+Issue=-
+Status=No Issues
+Date Reported=20251220
+=============================
+Room ID=402
+Issue=Door lock not working
+Status=Completed
+Date Reported=20251218
+=============================
+Room ID=403
+Issue=-
+Status=No Issues
+Date Reported=20251223
+=============================
+Room ID=404
+Issue=Lights flickering
+Status=Reported
+Date Reported=20251225
+=============================
+Room ID=405
+Issue=-
+Status=No Issues
+Date Reported=20251214
+=============================
+Room ID=501
+Issue=-
+Status=No Issues
+Date Reported=20251209
+=============================
+Room ID=502
+Issue=-
+Status=No Issues
+Date Reported=20251213
+=============================
+Room ID=503
+Issue=-
+Status=No Issues
+Date Reported=20251219
+=============================
+Room ID=504
+Issue=-
+Status=No Issues
+Date Reported=20251208
+=============================
+Room ID=505
+Issue=-
+Status=No Issues
+Date Reported=20251221
+=============================
+Room ID=601
+Issue=TV no signal
+Status=completed
+Date Reported=20251215
+=============================
+Room ID=602
+Issue=-
+Status=No Issues
+Date Reported=20251214
+=============================
+Room ID=603
+Issue=-
+Status=No Issues
+Date Reported=20251216
+=============================
+Room ID=604
+Issue=-
+Status=No Issues
+Date Reported=20251218
+=============================
+Room ID=605
+Issue=-
+Status=No Issues
+Date Reported=20251222
+=============================
+Room ID=701
+Issue=-
+Status=No Issues
+Date Reported=20251225
+=============================
+Room ID=702
+Issue=Power sockets not fuctioning
+Status=Completed
+Date Reported=20251224
+=============================
+Room ID=703
+Issue=-
+Status=No Issues
+Date Reported=20251217
+=============================
+Room ID=704
+Issue=-
+Status=No Issues
+Date Reported=20251207
+=============================
+Room ID=705
+Issue=-
+Status=No Issues
+Date Reported=20251208
+=============================
+Room ID=801
+Issue=-
+Status=No Issues
+Date Reported=20251205
+=============================
+Room ID=802
+Issue=-
+Status=No Issues
+Date Reported=20251223
+=============================
+Room ID=803
+Issue=Bad smell in bathroom
+Status=Completed
+Date Reported=20251220
+=============================
+Room ID=804
+Issue=-
+Status=No Issues
+Date Reported=20251209
+=============================
+Room ID=805
+Issue=-
+Status=No Issues
+Date Reported=20251219
+=============================

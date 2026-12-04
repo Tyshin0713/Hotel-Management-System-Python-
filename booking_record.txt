@@ -1,0 +1,36 @@
+Room Booked=601
+Check-in Date=20251205
+Check-out Date=20251207
+Status=booked
+Booking ID=B001
+-------------------------
+Room Booked=805
+Check-in Date=20251207
+Check-out Date=20251209
+Status=booked
+Booking ID=B003
+-------------------------
+Room Booked=301
+Check-in Date=20251204
+Check-out Date=20251206
+Status=booked
+Booking ID=B004
+-------------------------
+Room Booked=303
+Check-in Date=20251203
+Check-out Date=20251205
+Status=booked
+Booking ID=B007
+-------------------------
+Room Booked=801
+Check-in Date=20251204
+Check-out Date=20251212
+Status=booked
+Booking ID=B008
+-------------------------
+Room Booked=601
+Check-in Date=20251212
+Check-out Date=20251213
+Status=booked
+Booking ID=B012
+-------------------------

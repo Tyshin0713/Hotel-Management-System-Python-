@@ -1,0 +1,14 @@
+Booking_id|Guest_name|Checkindate|Checkoutdate|Status|total_amount|Pax|mattress_preference|view_preference
+B001|Yasre|20251205|20251207|Paid|240|2|pocket spring|sea view
+B002|Priscilla|20251206|20251208|Cancelled|300|4|memory foam|near elevator
+B003|Ying Hui|20251207|20251209|Paid|320|2|latex|garden view
+B004|Tan Yoong Shin|20251204|20251206|Paid|440|5|hybrid|NULL
+B005|Arun|20251206|20251210|Paid|1200|3|waterbed|sea view
+B006|Prithik|20251207|20251208|Paid|300|10|adjustable mattress|near elevator
+B007|Jun Han|20251203|20251205|Paid|900|8|innerspring|near elevator
+B008|Jing xi|20251204|20251212|Paid|1280|2|airbed|sea view
+B009|aa|20251212|20251213|Cancelled|120|2|NULL|NULL
+B010|a|20251212|20251213|Cancelled|120|2|NULL|NULL
+B011|bbb|20251212|20251213|Cancelled|120|2|NULL|NULL
+B012|b|20251212|20251213|Paid|120|2|NULL|NULL
+B013|abc|20251212|20251213|Booked|120|2|NULL|sea view

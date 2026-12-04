@@ -1,0 +1,140 @@
+Room ID=201
+Room Type=Junior Suite
+Price=Rm280
+------------------
+Room ID=202
+Room Type=Junior Suite
+Price=Rm280
+------------------
+Room ID=203
+Room Type=Junior Suite
+Price=Rm280
+------------------
+Room ID=204
+Room Type=Junior Suite
+Price=Rm280
+------------------
+Room ID=205
+Room Type=Junior Suite
+Price=Rm280
+------------------
+Room ID=301
+Room Type=Family Room
+Price=Rm220
+------------------
+Room ID=302
+Room Type=Family Room
+Price=Rm220
+------------------
+Room ID=303
+Room Type=Family Room
+Price=Rm220
+------------------
+Room ID=304
+Room Type=Family Room
+Price=Rm220
+------------------
+Room ID=305
+Room Type=Family Room
+Price=Rm220
+------------------
+Room ID=401
+Room Type=Conncting Rooms
+Price=Rm300
+------------------
+Room ID=402
+Room Type=Conncting Rooms
+Price=Rm300
+------------------
+Room ID=403
+Room Type=Conncting Rooms
+Price=Rm300
+------------------
+Room ID=404
+Room Type=Conncting Rooms
+Price=Rm300
+------------------
+Room ID=405
+Room Type=Conncting Rooms
+Price=Rm300
+------------------
+Room ID=501
+Room Type=Two-Bedroom Suite
+Price=Rm450
+------------------
+Room ID=502
+Room Type=Two-Bedroom Suite
+Price=Rm450
+------------------
+Room ID=503
+Room Type=Two-Bedroom Suite
+Price=Rm450
+------------------
+Room ID=504
+Room Type=Two-Bedroom Suite
+Price=Rm450
+------------------
+Room ID=505
+Room Type=Two-Bedroom Suite
+Price=Rm450
+------------------
+Room ID=601
+Room Type=Classic Queen
+Price=Rm120
+------------------
+Room ID=602
+Room Type=Classic Queen
+Price=Rm120
+------------------
+Room ID=603
+Room Type=Classic Queen
+Price=Rm120
+------------------
+Room ID=604
+Room Type=Classic Queen
+Price=Rm120
+------------------
+Room ID=605
+Room Type=Classic Queen
+Price=Rm120
+------------------
+Room ID=701
+Room Type=Superior King
+Price=Rm150
+------------------
+Room ID=703
+Room Type=Superior King
+Price=Rm150
+------------------
+Room ID=704
+Room Type=Superior King
+Price=Rm150
+------------------
+Room ID=705
+Room Type=Superior King
+Price=Rm150
+------------------
+Room ID=702
+Room Type=Superior King
+Price=Rm150
+------------------
+Room ID=801
+Room Type=City View Twin
+Price=Rm160
+------------------
+Room ID=802
+Room Type=City View Twin
+Price=Rm160
+------------------
+Room ID=803
+Room Type=City View Twin
+Price=Rm160
+------------------
+Room ID=804
+Room Type=City View Twin
+Price=Rm160
+------------------
+Room ID=805
+Room Type=City View Twin
+Price=Rm160
+------------------

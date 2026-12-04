@@ -1,0 +1,1 @@
+{'Classic Queen': 360, 'Superior King': 0, 'City View Twin': 1600, 'Family Room': 1340, 'Junior Suite': 0, 'Connecting Rooms': 1500, 'Two-Bedroom Suite': 0} 

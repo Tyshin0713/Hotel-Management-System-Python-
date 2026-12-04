@@ -1,0 +1,8 @@
+B001,Classic Queen,2,120,240,credit card
+B003,City View Twin,2,160,320,e-wallet
+B004,Family Room,2,220,440,bank transfer
+B007,Family Room,2,450,900,debit card
+B008,City View Twin,8,160,1280,credit card
+B005,Connecting Rooms,4,300,1200,credit card
+B006,Connecting Rooms,1,300,300,bank transfer
+B012,Classic Queen,1,120,120,credit card

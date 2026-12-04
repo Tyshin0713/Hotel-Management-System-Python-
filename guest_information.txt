@@ -1,0 +1,45 @@
+Guest ID=002
+Guest Name=BBB
+Guest Gender=MALE
+Guest Room=202
+-------------------------
+Guest ID=003
+Guest Name=CCC
+Guest Gender=FEMALE
+Guest Room=203
+-------------------------
+Guest ID=004
+Guest Name=DDD
+Guest Gender=FEMALE
+Guest Room=204
+-------------------------
+Guest ID=001
+Guest Name=AAA
+Guest Gender=FEMALE
+Guest Room=201
+-------------------------
+Guest ID=005
+Guest Name=EEE
+Guest Gender=MALE
+Guest Room=205
+-------------------------
+Guest ID=006
+Guest Name=FFF
+Guest Gender=FEMALE
+Guest Room=302
+-------------------------
+Guest ID=007
+Guest Name=AAA
+Guest Gender=MALE
+Guest Room=304
+-------------------------
+Guest ID=008
+Guest Name=ABC
+Guest Gender=MALE
+Guest Room=304
+-------------------------
+Guest ID=010
+Guest Name=BEN
+Guest Gender=MALE
+Guest Room=302
+-------------------------

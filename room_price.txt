@@ -1,0 +1,8 @@
+RoomName,Price,Availability
+Classic Queen,120,Available
+Superior King,150,Available
+City View Twin,160,Available
+Family Room,220,Available
+Junior Suite,280,Available
+Connecting Rooms,300,Available
+Two-Bedroom Suite,450,Available

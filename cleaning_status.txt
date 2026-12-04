@@ -1,0 +1,175 @@
+Room ID=201
+Status=Dirty
+Date=-
+Mattress preference=-
+=========================
+Room ID=202
+Status=Clean
+Date=-
+Mattress preference=-
+=========================
+Room ID=203
+Status=Dirty
+Date=-
+Mattress preference=-
+=========================
+Room ID=204
+Status=Clean
+Date=-
+Mattress preference=-
+=========================
+Room ID=205
+Status=Clean
+Date=-
+Mattress preference=-
+=========================
+Room ID=301
+Status=Dirty
+Date=20251204
+Mattress preference=Hybrid
+=========================
+Room ID=302
+Status=Clean
+Date=20251203
+Mattress preference=Innerspring
+=========================
+Room ID=303
+Status=Clean
+Date=-
+Mattress preference=-
+=========================
+Room ID=304
+Status=Dirty
+Date=-
+Mattress preference=-
+=========================
+Room ID=305
+Status=Clean
+Date=-
+Mattress preference=-
+=========================
+Room ID=401
+Status=Dirty
+Date=-
+Mattress preference=-
+=========================
+Room ID=402
+Status=Dirty
+Date=-
+Mattress preference=-
+=========================
+Room ID=403
+Status=Dirty
+Date=-
+Mattress preference=-
+=========================
+Room ID=404
+Status=In Progress
+Date=-
+Mattress preference=-
+=========================
+Room ID=405
+Status=In Progress
+Date=-
+Mattress preference=-
+=========================
+Room ID=501
+Status=Clean
+Date=-
+Mattress preference=-
+=========================
+Room ID=502
+Status=Clean
+Date=-
+Mattress preference=-
+=========================
+Room ID=503
+Status=Dirty
+Date=-
+Mattress preference=-
+=========================
+Room ID=504
+Status=In progress
+Date=-
+Mattress preference=-
+=========================
+Room ID=505
+Status=Clean
+Date=-
+Mattress preference=-
+=========================
+Room ID=601
+Status=clean
+Date=20251205
+Mattress preference=Pocket Spring
+=========================
+Room ID=602
+Status=Dirty
+Date=20251206
+Mattress preference=Waterbed
+=========================
+Room ID=603
+Status=In Progress
+Date=20251207
+Mattress preference=Adjustable Mattress
+=========================
+Room ID=604
+Status=Clean
+Date=-
+Mattress preference=-
+=========================
+Room ID=605
+Status=In Progress
+Date=-
+Mattress preference=-
+=========================
+Room ID=701
+Status=Clean
+Date=-
+Mattress preference=-
+=========================
+Room ID=702
+Status=Clean
+Date=-
+Mattress preference=-
+=========================
+Room ID=703
+Status=Dirty
+Date=-
+Mattress preference=-
+=========================
+Room ID=704
+Status=Clean
+Date=-
+Mattress preference=-
+=========================
+Room ID=705
+Status=Clean
+Date=-
+Mattress preference=-
+=========================
+Room ID=801
+Status=In Progress
+Date=20251204
+Mattress preference=Airbed
+=========================
+Room ID=802
+Status=In Progress
+Date=-
+Mattress preference=-
+=========================
+Room ID=803
+Status=Dirty
+Date=-
+Mattress preference=-
+=========================
+Room ID=804
+Status=Clean
+Date=-
+Mattress preference=-
+=========================
+Room ID=805
+Status=In Progress
+Date=20251207
+Mattress preference=Latex
+=========================
